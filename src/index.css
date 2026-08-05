@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+body { background-color: #f3f4f6; color: #1f2937; margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+.main-wrapper { max-width: 1000px; margin: 30px auto; padding: 20px; }
+.app-header { text-align: center; margin-bottom: 30px; background: #1e3a8a; color: white; padding: 20px; border-radius: 10px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+.app-header h1 { margin: 0 0 5px 0; font-size: 28px; }
+.app-header p { margin: 0; opacity: 0.8; font-size: 15px; }
+.content-container { display: flex; flex-direction: column; gap: 25px; }
+.metrics-form { background: white; padding: 30px; border-radius: 10px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); display: flex; flex-direction: column; gap: 25px; }
+.form-section { border-bottom: 1px solid #e5e7eb; padding-bottom: 20px; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 15px; }
+.form-section h3 { grid-column: 1 / -1; color: #1e3a8a; margin: 0 0 5px 0; font-size: 18px; border-left: 4px solid #3b82f6; padding-left: 8px; }
+.form-group { display: flex; flex-direction: column; gap: 5px; }
+.form-group label { font-size: 13px; font-weight: 600; color: #4b5563; }
+.form-group input, .form-group select { padding: 8px 12px; border: 1px solid #d1d5db; border-radius: 6px; font-size: 14px; outline: none; transition: border 0.2s; }
+.form-group input:focus, .form-group select:focus { border-color: #3b82f6; }
+.submit-button { background: #3b82f6; color: white; border: none; padding: 14px; border-radius: 6px; font-size: 16px; font-weight: bold; cursor: pointer; transition: background 0.2s; margin-top: 10px; }
+.submit-button:hover { background: #2563eb; }
+.submit-button:disabled { background: #9ca3af; cursor: not-allowed; }
+.diagnostic-result-card { background: white; padding: 25px; border-radius: 10px; text-align: center; box-shadow: 0 4px 10px rgba(0,0,0,0.1); animation: fadeIn 0.4s ease-out; }
+.status-badge { display: inline-block; padding: 10px 30px; border-radius: 50px; font-size: 24px; font-weight: 800; margin: 15px 0; letter-spacing: 1px; }
+.diagnostic-result-card.fit { border-top: 8px solid #10b981; }
+.diagnostic-result-card.fit .status-badge { background: #d1fae5; color: #065f46; }
+.diagnostic-result-card.at-risk { border-top: 8px solid #f59e0b; }
+.diagnostic-result-card.at-risk .status-badge { background: #fef3c7; color: #92400e; }
+.diagnostic-result-card.unhealthy { border-top: 8px solid #ef4444; }
+.diagnostic-result-card.unhealthy .status-badge { background: #fee2e2; color: #991b1b; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
